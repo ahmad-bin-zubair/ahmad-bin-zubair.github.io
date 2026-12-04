@@ -859,12 +859,13 @@ main .kicker::before{content:counter(sec,decimal-leading-zero);display:inline-bl
     <div>
       <p><b>Problem:</b> a failed internet link or an err-disabled switch port was usually noticed only when a user called, and fixing a port meant logging in to the switch by hand.</p>
       <ul>
-        <li><b>Automatic checks on 29 devices:</b> ping every 30 s, switches over encrypted <b>SNMPv3</b> every 60 s, firewall SD-WAN health through its <b>REST API</b> and Wi-Fi through the controller API.</li>
+        <li><b>Automatic checks on 29 devices:</b> ping every 30 s, switches over encrypted <b>SNMPv3</b> every 60 s, firewall SD-WAN health through its <b>REST API</b>, Wi-Fi through the controller API and server health (CPU, RAM, disks) from <b>VMware ESXi</b> with a read-only account.</li>
         <li><b>Teams alerts</b> only when a state changes (down, recovered, err-disabled), so there is no alert noise.</li>
         <li><b>One-click port recovery:</b> re-enables an err-disabled access port over SSH; trunk and uplink ports are protected in code.</li>
-        <li><b>Secure by design:</b> roles (admin, operator, viewer), lockout, audit log, read-only device accounts, VPN-only access, 50+ automated tests.</li>
+        <li><b>Secure by design:</b> <b>Active Directory</b> sign-in with 2-step codes, one account per person with roles (admin, operator, viewer, auditor), lockout, audit log, read-only device accounts, VPN-only access, 50+ automated tests.</li>
+        <li><b>Rebuild in about 30 minutes:</b> a documented pack (runbook, setup script, config templates) sets it up on a new Linux server, and a watchdog restarts it if it stops answering.</li>
       </ul>
-      <div class="tags"><span class="tag me">I built it</span><span class="tag">Python · FastAPI</span><span class="tag">Docker</span><span class="tag">SNMPv3</span><span class="tag">SSH</span><span class="tag">REST API</span><span class="tag">VMware ESXi</span></div>
+      <div class="tags"><span class="tag me">I built it</span><span class="tag">Python · FastAPI</span><span class="tag">Docker</span><span class="tag">Active Directory (LDAPS)</span><span class="tag">SNMPv3</span><span class="tag">SSH</span><span class="tag">REST API</span><span class="tag">VMware ESXi</span></div>
     </div>
     <div>
       <!-- wide screens -->
@@ -1037,7 +1038,7 @@ main .kicker::before{content:counter(sec,decimal-leading-zero);display:inline-bl
     <div class="tl reveal"><small>JUN 2025</small><h3>IT &amp; Support Intern</h3><p>Helpdesk tickets, PC setup, software installs, IT inventory.</p></div>
     <div class="tl reveal"><small>SEP 2025</small><h3>IT Support Engineer</h3><p>Helpdesk and ticketing, Wi-Fi access points, VMs on VMware ESXi, onboarding and offboarding, remote support.</p></div>
     <div class="tl reveal"><small>FEB 2026</small><h3>IT System &amp; Network Administrator · Team Management</h3><p>Network, firewall, servers, Active Directory and Group Policy; leading the IT support team on a night shift.</p></div>
-    <div class="tl now reveal"><small>NOW</small><h3>Automation in production</h3><p>The weekly patch and compliance cycle, the daily fleet shutdown and my NOC console all run in production.</p></div>
+    <div class="tl now reveal"><small>NOW</small><h3>Automation in production</h3><p>The weekly patch and compliance cycle, the daily fleet shutdown, my NOC console and a weekly security report pack for management all run in production.</p></div>
   </div>
   <h3 class="edu-h reveal">Education</h3>
   <div class="edu">
