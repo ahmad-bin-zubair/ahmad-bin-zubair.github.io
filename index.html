@@ -410,7 +410,7 @@ svg.fleet .flowline{stroke-dasharray:6 16;animation:dashmove 1.2s linear infinit
 @keyframes chipin{from{opacity:0;translate:0 10px;scale:.92}to{opacity:1;translate:0 0;scale:1}}
 .lp{margin-top:26px}
 .lp-title{font-size:12.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
-.lp ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.lp ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .lp li{position:relative;padding-top:46px;min-width:0}
 .lp li:not(:last-child)::after{content:"";position:absolute;top:14px;left:56px;width:calc(100% - 20px);height:3px;border-radius:3px}
 .lp li.done::after{background:linear-gradient(90deg,var(--teal),var(--sky));transform-origin:left}
@@ -1074,6 +1074,7 @@ main .kicker::before{content:counter(sec,decimal-leading-zero);display:inline-bl
     <div class="lp-title">My learning path</div>
     <ol>
       <li class="done"><span class="lp-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div class="card"><small>Passed</small><h3>Microsoft Azure Administrator (AZ-104)</h3><p>Identity, networking, VMs, storage and monitoring in Azure.</p></div></li>
+      <li class="done"><span class="lp-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div class="card"><small>Passed</small><h3>Fortinet NSE 3 (FortiGate Operator)</h3><p>Firewall policies, VPN, security profiles and high availability.</p></div></li>
       <li class="now"><span class="lp-dot"></span><div class="card"><small>Learning now</small><h3>Microsoft 365 lab</h3><p>Entra ID and Intune: the cloud version of Active Directory and Group Policy.</p></div></li>
       <li class="next"><span class="lp-dot"></span><div class="card"><small>Next</small><h3>CCNA</h3><p>To formalise my Cisco switching and routing skills.</p></div></li>
     </ol>
